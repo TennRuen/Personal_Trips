@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Travels</title>
+  
+  <!-- Fonts: Playfair Display (Serif) & DM Mono (Monospace) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Header Strip -->
+  <header class="top-bar">
+    <a href="index.html" class="back-link">← Back to all trips</a>
+    <div class="trip-title">Loading...</div>
+    <div class="trip-duration"></div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="plan-content" class="plan-container">
+    <!-- Plan HTML fragment injected by main.js -->
+  </main>
+  
+  <!-- Sticky Mobile Back Button -->
+  <a href="index.html" class="mobile-back" aria-label="Back to all trips">←</a>
+
+  <footer>
+    🧭
+  </footer>
+
+  <!-- App Logic -->
+  <script src="assets/main.js"></script>
+</body>
+</html>
